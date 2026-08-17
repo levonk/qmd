@@ -13,7 +13,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        # NOTE: macos-15-intel is GitHub's last x86_64 macOS runner label,
+        # retired Fall 2027. After that, drop the Intel entry and rely on
+        # manual local capture for x86_64-darwin FOD hashes.
+        os: [ubuntu-latest, macos-latest, macos-15-intel]
 
     steps:
       - uses: actions/checkout@v4

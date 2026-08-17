@@ -49,7 +49,7 @@
 
           # Populate these on first build for additional hosts if/when needed.
           aarch64-linux = pkgs.lib.fakeHash;
-          x86_64-darwin = pkgs.lib.fakeHash;
+          x86_64-darwin = "sha256-B8YZsB+JRkG98nhZ71yrULSiOFBfbYJJVHcQ/SSf3yU=";
         };
 
         nodeModules = pkgs.stdenvNoCC.mkDerivation {
